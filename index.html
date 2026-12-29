@@ -43,7 +43,7 @@
     <button id="retry" class="btn" style="display:none" onclick="go()">Tentar novamente</button>
   </div>
   <script>
-    const RE_URL = /^https:\/\/[a-z0-9-]+\.trycloudflare\.com$/;
+    const RE_URL = /^https:\/\/(?:[a-z0-9-]+\.trycloudflare\.com|[a-z0-9.-]+\.lhr\.life)$/;
     async function loadTarget() {
       const candidates = [
         {
